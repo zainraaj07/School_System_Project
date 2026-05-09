@@ -1,0 +1,149 @@
+/* 🌈 Body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: azure;
+}
+
+/* 🔷 NAVBAR */
+.navbar {
+    background: linear-gradient(to right, #4da6ff, #66b3ff);
+    padding: 14px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    margin: 0;
+    color: white;
+}
+
+/* 🔙 Navbar Back Button */
+.navbar a {
+    text-decoration: none;
+    background: white;
+    color: #333;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #f1f1f1;
+}
+
+/* 📦 Container */
+.container {
+    padding: 30px;
+}
+
+/* 🧾 Heading */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* 🎓 CLASS BUTTONS */
+.class-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Class Button */
+.class-btn {
+    display: block;
+    padding: 12px;
+    background: skyblue;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.class-btn:hover {
+    background: #4da6ff;
+    color: white;
+}
+
+/* 🔙 Back Button */
+.back-btn {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 8px 15px;
+    background: gray;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* 📊 TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background: #4da6ff;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+/* Hover effect */
+table tr:hover {
+    background: #f5f9ff;
+}
+
+/* ============================= */
+/* 🔥 ACTION BUTTONS (NEW ADD) */
+/* ============================= */
+
+/* Common style */
+.edit-btn, .delete-btn {
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 2px;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+/* ✏️ Edit Button */
+.edit-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #218838;
+    transform: scale(1.08);
+}
+
+/* 🗑 Delete Button */
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+    transform: scale(1.08);
+}

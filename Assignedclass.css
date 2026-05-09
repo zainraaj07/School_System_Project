@@ -1,0 +1,128 @@
+/* 🌈 BODY */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+/* 🔷 NAVBAR */
+.navbar {
+    background: skyblue;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    margin: 0;
+    color: white;
+}
+
+/* 🔙 BACK BUTTON */
+.navbar a {
+    background: white;
+    color: black;
+    padding: 6px 14px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #f1f1f1;
+}
+
+/* 📦 CONTAINER */
+.container {
+    padding: 30px;
+}
+
+/* 🔐 LOGIN FORM CENTER */
+.login-form {
+    width: 300px;
+    margin: 60px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.login-form input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.login-form button {
+    padding: 10px;
+    background: skyblue;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background: #4da6ff;
+}
+
+/* ❌ ERROR */
+.error {
+    color: red;
+    text-align: center;
+}
+
+/* 📊 TABLE */
+table {
+    width: 70%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #4da6ff;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #f5f9ff;
+}
+
+/* 🔄 RESET BUTTON */
+.top-bar {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.reset-btn {
+    background: gray;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.reset-btn:hover {
+    background: #555;
+}
+
+/* 🧾 HEADING */
+h2 {
+    text-align: center;
+}

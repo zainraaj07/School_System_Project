@@ -1,0 +1,120 @@
+/* --- Global --- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0px;
+}
+
+/* --- Navbar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+     background: linear-gradient(to right, #4da6ff, #66b3ff);
+    padding: 22px 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.navbar .left h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.logout {
+    text-decoration: none;
+    color: #fff;
+    background-color: #1E90FF;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+
+.logout:hover {
+    background-color: #187bcd;
+}
+
+/* --- Main Content --- */
+.main-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* --- Add Button --- */
+.add-btn {
+    display: inline-block;
+    margin-bottom: 15px;
+    margin-top: 20px;
+    padding: 8px 15px;
+    background-color: #1E90FF;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.add-btn:hover {
+    background-color: #187bcd;
+}
+
+/* --- Table Styling --- */
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+table th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+}
+
+table tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* --- Action Buttons --- */
+.edit-btn, .delete-btn {
+    text-decoration: none;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-right: 5px;
+}
+
+.edit-btn {
+    background-color: #4CAF50;
+}
+
+.edit-btn:hover {
+    background-color: #45a049;
+}
+
+.delete-btn {
+    background-color: #f44336;
+}
+
+.delete-btn:hover {
+    background-color: #da190b;
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+    body { padding: 10px; }
+    .navbar { flex-direction: column; align-items: flex-start; }
+    .logout { margin-top: 8px; }
+    table th, table td { font-size: 13px; padding: 8px; }
+}

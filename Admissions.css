@@ -1,0 +1,45 @@
+/* Navbar */
+.custom-navbar{
+     background: linear-gradient(to right, #4da6ff, #66b3ff);
+    padding: 12px 20px;
+}
+.navbar h2 {
+    color: white;
+    margin: 0;
+    font-size: 22px;
+}
+/* Navbar text */
+.navbar-brand{
+    font-size: 22px;
+}
+
+/* Body background */
+body{
+    background-color: azure;
+    font-family: Arial, sans-serif;
+}
+
+/* Table styling */
+.table{
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Table hover effect */
+.table tbody tr:hover{
+    background-color: #f1f1f1;
+    transition: 0.3s;
+}
+
+/* Heading */
+h2{
+    font-weight: bold;
+    color: black;
+}
+
+/* Button styling */
+.btn-light{
+    font-weight: 500;
+    border-radius: 8px;
+}

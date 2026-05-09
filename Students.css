@@ -1,0 +1,186 @@
+/* 🌈 Body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: azure;
+}
+
+/* 🔷 NAVBAR */
+.navbar {
+    background: linear-gradient(to right, #4da6ff, #66b3ff);
+    padding: 17px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.navbar h2 {
+    color: white;
+    margin: 0;
+    font-size: 22px;
+}
+
+/* 🔙 Back Button */
+.logout {
+    background: white;
+    color: #333;
+    padding: 6px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.logout:hover {
+    background: #f1f1f1;
+}
+
+/* 📦 Main Content */
+.main-content {
+    padding: 30px;
+}
+
+/* 🧾 Heading */
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+/* 🔽 Select Class Center Box */
+.class-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: fit-content;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Dropdown */
+.class-form select {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-right: 10px;
+}
+
+/* 🔘 Filter Button */
+.filter-btn {
+    padding: 8px 16px;
+    background: linear-gradient(to right, #4da6ff, #66b3ff);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    color: white;
+    transition: 0.3s;
+}
+
+.filter-btn:hover {
+    background: #3399ff;
+}
+
+/* 🔝 Top Buttons Layout */
+.top-bar {
+    margin: 15px 0;
+    display: flex;
+    justify-content: space-between; /* left + right */
+    align-items: center;
+}
+
+/* ➕ Add Button (LEFT) */
+.add-btn {
+    background: #28a745;
+    padding: 7px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #218838;
+}
+
+/* 🔙 Reset Button (RIGHT) */
+.back-btn {
+    background: #f0f0f0;
+    padding: 7px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #ddd;
+}
+
+/* 🧾 Table Box */
+.table-box {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* 📊 Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background: #4da6ff;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+/* Hover effect */
+table tr:hover {
+    background: #f5f9ff;
+}
+
+/* ✏ Edit Button */
+.edit-btn {
+    background: #ffc107;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: black;
+    font-size: 13px;
+    margin-right: 5px;
+    transition: 0.3s;
+}
+
+.edit-btn:hover {
+    background: #e0a800;
+}
+
+/* ❌ Delete Button */
+.delete-btn {
+    background: #dc3545;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #c82333;
+}

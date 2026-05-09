@@ -1,0 +1,115 @@
+/* 🌈 Body */
+body {
+    font-family: Arial;
+    background: azure;
+    margin: 0;
+}
+
+/* 🔷 NAVBAR */
+.navbar {
+     background: linear-gradient(to right, #4da6ff, #66b3ff);
+    padding: 17px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Title */
+.navbar h2 {
+    margin: 0;
+    color: white;
+}
+
+/* 🔙 Back Button */
+.navbar a {
+    text-decoration: none;
+    background: white;
+    color: #333;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #f1f1f1;
+}
+
+/* 📦 Container (center card) */
+.container {
+    width: 400px;
+    margin: 60px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+/* 🔍 Search Form */
+.search-form input {
+    padding: 10px;
+    width: 80%;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+/* Button */
+.search-form button {
+    padding: 10px 20px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-form button:hover {
+    background: #218838;
+}
+
+/* 📊 Table */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #4da6ff;
+    color: white;
+}
+
+td, th {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+/* Hover */
+table tr:hover {
+    background: #f5f9ff;
+}
+
+/* 📊 Summary */
+.summary {
+    margin-top: 20px;
+    font-size: 16px;
+    background: #f8fbff;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* ❌ Error */
+.error {
+    color: red;
+    margin-top: 10px;
+}

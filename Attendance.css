@@ -1,0 +1,108 @@
+/* 🔥 BODY */
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+/* 🔝 NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#212529;
+    color:white;
+    padding:15px 20px;
+}
+
+/* 🔙 BACK BUTTON */
+.back-btn{
+    background:#0d6efd;
+    color:white;
+    padding:8px 15px;
+    border-radius:5px;
+    text-decoration:none;
+}
+
+.back-btn:hover{
+    background:#0b5ed7;
+}
+
+/* 🔴 LOGOUT */
+.logout-btn{
+    background:#dc3545;
+    color:white;
+    padding:8px 15px;
+    border-radius:5px;
+    text-decoration:none;
+}
+
+.logout-btn:hover{
+    background:#bb2d3b;
+}
+
+/* 📦 CONTAINER */
+.container{
+    padding:20px;
+}
+
+/* 🎯 CLASS BUTTONS */
+.class-btn{
+    display:inline-block;
+    padding:10px 15px;
+    margin:5px;
+    background:#198754;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.class-btn:hover{
+    background:#157347;
+}
+
+/* 📊 TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    margin-top:20px;
+}
+
+table th{
+    background:#343a40;
+    color:white;
+    padding:10px;
+}
+
+table td{
+    padding:10px;
+    text-align:center;
+    border:1px solid #ddd;
+}
+
+/* 🔘 BUTTON */
+button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0b5ed7;
+}
+
+/* ❌ ERROR */
+.error{
+    color:red;
+    text-align:center;
+}
+
+/* ✅ SUCCESS */
+.success{
+    color:green;
+    text-align:center;
+}

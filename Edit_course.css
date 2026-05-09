@@ -1,0 +1,78 @@
+/* 🌈 Body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: azure;
+}
+
+/* 🔷 NAVBAR */
+.navbar {
+     background: linear-gradient(to right, #4da6ff, #66b3ff);
+    padding: 14px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Title */
+.navbar h2 {
+    margin: 0;
+    color: white;
+}
+
+/* 🔙 Back Button (RIGHT WHITE) */
+.back-btn {
+    text-decoration: none;
+    background: white;
+    color: #333;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #f1f1f1;
+}
+
+/* 📦 FORM CENTER BOX */
+.form-box {
+    width: 400px;
+    margin: 80px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+/* Heading */
+.form-box h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* Input */
+.form-box input {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+.form-box button {
+    width: 95%;
+    padding: 10px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-box button:hover {
+    background: #218838;
+}

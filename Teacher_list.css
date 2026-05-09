@@ -1,0 +1,119 @@
+/* 🌈 Global */
+body {
+    font-family: Arial, sans-serif;
+    background-color: azure;
+    margin: 0;
+}
+
+/* 🔷 Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, #4da6ff, #66b3ff);
+    padding: 15px 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.navbar .title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* 🔙 Back Button */
+.back-btn{
+    text-decoration: none;
+    color: #333;
+    background: #fff;
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.back-btn:hover{
+    background: #f1f1f1;
+}
+
+/* 📦 Container */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+}
+
+/* 🧾 Heading */
+.heading {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* 📊 Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background: #4da6ff;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+table tr:hover {
+    background: #f5f9ff;
+}
+
+/* 🔥 IMPORTANT FIX */
+.action-btn{
+    display: inline-block;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin: 2px;
+    transition: 0.3s;
+}
+
+/* ✏ Edit */
+.action-btn.edit{
+    background: #ffc107;
+    color: black;
+}
+
+.action-btn.edit:hover{
+    background: #e0a800;
+}
+
+/* ❌ Delete */
+.action-btn.delete{
+
+    background: #dc3545;
+    color: white;
+}
+
+.action-btn.delete:hover{
+    background: #c82333;
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .back-btn {
+        margin-top: 10px;
+    }
+}

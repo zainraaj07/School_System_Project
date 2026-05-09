@@ -1,0 +1,211 @@
+* 
+{
+    padding: 0;
+    margin: 0;
+}
+
+nav
+{
+    position: fixed;
+    background-color: skyblue;
+    height: 70px;
+    width: 100%;
+    z-index: 1;
+}
+.logo 
+{
+    font-size: 25px;
+    position: relative;
+    left: 5%;
+    color: white;
+    font-weight: bold;
+    line-height: 70px;
+}
+
+ul{
+    position: relative;
+    float: right;
+    margin-right: 20px;
+}
+
+ul li {
+    display: inline-block;
+    line-height: 70px;
+    margin: 0 5px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+}
+
+.main_img {
+      width: 100%;
+    height: 400px;          /* Increased from 300px to 500px */
+}
+.section1 {
+    padding-top: 70px;
+}
+.img_text {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    padding: 10px 30px;
+    font-size: 24px; /* ✅ Fixed size */
+    font-weight: bold;
+    text-align: center;
+    border-radius: 8px;
+    white-space: nowrap; /* Prevents line break */
+}
+
+
+.welcome_img {
+    width: 100%;
+    height: 250px;
+}
+
+.container {
+    padding-top: 70px;
+}
+.teacher{
+    padding-bottom: -15px;
+    padding-right: 30px;
+    padding-left: 30px;
+}
+.text_a{
+text-align: center;
+}
+.center_text{
+    padding-top: 10px;
+}
+.lable_text
+{
+   display: inline-block;
+    width: 100px;
+    text-align: right;
+    padding-right: 35px;
+    font-weight: bold;
+}
+.Admission_form {
+    width: 43%;
+    margin: auto;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+}
+
+.adm_int {
+    padding-top: 15px;
+    text-align: center;
+}
+
+.lable_text {
+    display: inline-block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+.lable_texts
+{
+  display: inline-block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 16px;
+    padding-left: 1px;
+}
+.lable_textss
+{
+      display: inline-block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 16px;
+    padding-right: 8px;
+}
+
+.input_des,
+.input_text {
+    width: 80%;
+    height: 40px;
+    border-radius: 25px;
+    border: 1px solid blue;
+    padding: 5px 15px;
+    display: block;
+    margin: auto;
+}
+
+.input_text {
+    height: 120px;
+    resize: none; /* optional: disables resizing */
+}
+
+#submit {
+    display: block;
+    margin: 30px auto 0 auto;
+    width: 30%;
+}
+.text_t{
+    padding-top: 20px;
+}
+
+.btnbtn-primary{
+ padding-left: 10px;
+ padding-right: 10px;
+}
+footer {
+    background-color: skyblue;
+    height: 70px;
+    width: 100%;
+}
+.footer_text {
+    text-align: center;
+    color: white;
+    top: 25%;
+    position: relative;
+
+}
+.image-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+.loginform_des {
+    padding-top: 200px;
+}
+
+.lable_des {
+    display: inline-block;
+    color: skyblue;
+    width: 100px;
+    text-align: right;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.login_form{
+    background-color: black;
+    width: 400px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+
+}
+
+.title_des{
+    background-color: skyblue;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    width: 400px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+
+.body_des{
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}

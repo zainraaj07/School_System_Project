@@ -1,0 +1,81 @@
+/* ==== GENERAL PAGE STYLING ==== */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* ==== NAVBAR ==== */
+.navbar {
+    background: #2d3436;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: white;
+}
+
+.nav-links a {
+    color: #dfe6e9;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #00cec9;
+}
+
+/* ==== TABLE AREA ==== */
+.table-area {
+    width: 90%;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background: #0984e3;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #dcdde1;
+    font-size: 15px;
+}
+
+table tr:hover {
+    background: #f1f2f6;
+}
+
+/* ==== BUTTON BADGE ==== */
+.badge {
+    padding: 6px 14px;
+    border-radius: 5px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.badge.present {
+    background: #00b894;
+}
+
+.badge.present:hover {
+    background: #019170;
+}

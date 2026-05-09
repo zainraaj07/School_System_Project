@@ -1,0 +1,116 @@
+/* 🌈 Body */
+body {
+    font-family: Arial;
+    background: azure;
+    margin: 0;
+}
+
+/* 🔷 NAVBAR */
+.navbar {
+ background: linear-gradient(to right, #4da6ff, #66b3ff);
+    padding: 14px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Title */
+.navbar h2 {
+    margin: 0;
+    color: white;
+}
+
+/* 🔙 Back Button (WHITE RIGHT) */
+.navbar a {
+    text-decoration: none;
+    background: white;
+    color: #333;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #f1f1f1;
+}
+
+/* 📦 Container (CENTER) */
+.container {
+    width: 500px;
+    margin: 60px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Form */
+input {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 20px;
+    background: #4da6ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #3399ff;
+}
+
+/* Table */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #4da6ff;
+    color: white;
+}
+
+td, th {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+tr:hover {
+    background: #f5f9ff;
+}
+
+/* Back button (inside page) */
+.back-box {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.back-btn {
+    background: gray;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.back-btn:hover {
+    background: #555;
+}
+
+/* Error */
+.error {
+    color: red;
+    margin-top: 10px;
+}

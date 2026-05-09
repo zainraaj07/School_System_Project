@@ -1,0 +1,127 @@
+CREATE DATABASE school_project;
+USE school_project;
+
+-- 🔹 USERS (Admin/Login)
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100),
+    phone VARCHAR(20),
+    email VARCHAR(100),
+    usertype VARCHAR(50),
+    password VARCHAR(255)
+);
+
+-- 🔹 CLASSES
+CREATE TABLE classes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    class_name VARCHAR(50)
+);
+
+-- 🔹 SUBJECTS
+CREATE TABLE subjects (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    subject_name VARCHAR(100),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 🔹 TEACHERS
+CREATE TABLE teachers (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    phone VARCHAR(20),
+    subject VARCHAR(100),
+    assigned_class INT,
+    teacher_code VARCHAR(50),
+    day VARCHAR(20),
+    start_time TIME,
+    end_time TIME,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (assigned_class) REFERENCES classes(id)
+);
+
+-- 🔹 STUDENTS
+CREATE TABLE students (
+    student_id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    phone VARCHAR(20),
+    course_id INT,
+    roll VARCHAR(50),
+    contact VARCHAR(20),
+    class INT,
+    date DATE,
+    status VARCHAR(20),
+    FOREIGN KEY (class) REFERENCES classes(id)
+);
+
+-- 🔹 ADMISSION
+CREATE TABLE admission (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    phone VARCHAR(20),
+    message TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 🔹 ANNOUNCEMENTS
+CREATE TABLE announcements (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    teacher_code VARCHAR(50),
+    class INT,
+    message TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (class) REFERENCES classes(id)
+);
+
+-- 🔹 ASSIGN TEACHER (RELATION TABLE)
+CREATE TABLE assign_teacher (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    teacher_id INT,
+    subject_id INT,
+    FOREIGN KEY (teacher_id) REFERENCES teachers(id),
+    FOREIGN KEY (subject_id) REFERENCES subjects(id)
+);
+
+-- 🔹 ATTENDANCE
+CREATE TABLE attendance (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    student_id INT,
+    date DATE,
+    status VARCHAR(20),
+    subject VARCHAR(100),
+    present_days INT,
+    total_days INT,
+    FOREIGN KEY (student_id) REFERENCES students(student_id)
+);
+
+-- 🔹 EXAMS
+CREATE TABLE exams (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    exam_name VARCHAR(100),
+    class INT,
+    subject VARCHAR(100),
+    exam_date DATE,
+    FOREIGN KEY (class) REFERENCES classes(id)
+);
+
+-- 🔹 FEES
+CREATE TABLE fees (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    student_id INT,
+    amount DECIMAL(10,2),
+    status VARCHAR(20),
+    due_date DATE,
+    FOREIGN KEY (student_id) REFERENCES students(student_id)
+);
+
+-- 🔹 MARKS
+CREATE TABLE marks (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    student_id INT,
+    subject VARCHAR(100),
+    total_marks INT,
+    obtained_marks INT,
+    FOREIGN KEY (student_id) REFERENCES students(student_id)
+);
